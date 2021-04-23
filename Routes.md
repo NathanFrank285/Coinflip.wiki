@@ -3,7 +3,7 @@
 
 ## /Dashboard
 ### Logged in
-* GET /userId
+* GET /dashboard
   * only for logged in users
 
 ### Not Logged in
@@ -27,7 +27,7 @@
 
 
 ## /Coindetail && Searchbar
-* /price/\<str:coinName>
+* GET /price/\<str:coinName>
   * includes price graph, 24h coin data
 
 ## /Portfolio
