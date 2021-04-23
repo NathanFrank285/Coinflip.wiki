@@ -1,1 +1,1 @@
-Database Schema
+![CoinFlip Database Schema](https://i.imgur.com/ybo7Huz.png)Database Schema
