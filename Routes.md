@@ -41,9 +41,3 @@
   * Selling: Calcing new cost per share
     * avg. cost should be the same, just subtract the number of coins being sold
 * DELETE /portfolio/:coinId
-
-
-
-- Adding Coin to Watchlist
-- Deleting Coin from Watchlist
-- Viewing Current Watchlist
